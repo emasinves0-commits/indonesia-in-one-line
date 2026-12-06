@@ -1,6 +1,6 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
-const line = "In Indonesia, by your third night the satay smoke reaches you before the corner does: your stool is already out, the charcoal crackling, extra peanut sauce, no chili — no need to ask.";
+const line = "In Indonesia, when the four o'clock rain hammers the zinc roofs, a stranger pulls you under her awning: bananas sizzling, hot sweet tea in your hands, sandals dripping — tomorrow she waves you in before it starts.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", line, "utf8");
